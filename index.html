@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pagan Training Club</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/css/glightbox.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #1a1a1a;
+      color: #f1f1f1;
+    }
+    h1, h2, h3 {
+      font-family: 'Anton', sans-serif;
+      letter-spacing: 1px;
+    }
+    .card {
+      background-color: #f9f9f9;
+      color: #1a1a1a;
+    }
+    #backToTop {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #dc2626;
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 50%;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      cursor: pointer;
+      display: none;
+      z-index: 50;
+    }
+    .gallery-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/js/glightbox.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+  window.addEventListener('scroll', () => {
+    const btn = document.getElementById('backToTop');
+    btn.style.display = window.scrollY > 300 ? 'block' : 'none';
+  });
+  window.addEventListener('DOMContentLoaded', () => {
+    GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true, zoomable: true });
+  });
+</script>
+
+<button id="backToTop" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<nav class="fixed w-full z-40 top-0 bg-gray-900 text-white">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <img src="images/logo.png" alt="Pagan Logo" class="h-16 w-auto">
+    <button class="md:hidden block text-white focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="hidden md:flex space-x-6 text-lg font-bold" id="desktop-menu">
+      <a href="#services" class="hover:text-red-400">Programlar</a>
+      <a href="#gallery" class="hover:text-red-400">Galeri</a>
+      <a href="#contact" class="hover:text-red-400">İletişim</a>
+    </div>
+  </div>
+  <div class="md:hidden hidden bg-gray-800 px-6 py-4 space-y-2 text-lg font-semibold" id="mobile-menu">
+    <a href="#services" class="block hover:text-red-400">Programlar</a>
+    <a href="#gallery" class="block hover:text-red-400">Galeri</a>
+    <a href="#contact" class="block hover:text-red-400">İletişim</a>
+  </div>
+</nav>
+<div class="pt-24"></div>
+
+<section class="h-screen bg-cover bg-center relative" style="background-image: url('https://source.unsplash.com/1600x900/?gym,fitness');">
+  <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center text-white text-center px-6">
+    <div class="max-w-2xl">
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 drop-shadow-lg">Pagan Training Club</h1>
+      <p class="text-xl md:text-2xl mb-6">Fitness | Boks | PT | Online Koçluk</p>
+      <a href="#services" class="bg-white text-black hover:bg-gray-300 px-8 py-3 rounded-full font-semibold transition shadow-lg">Programlara Göz At</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="py-20 px-6 bg-white text-black">
+  <h2 class="text-4xl font-bold text-center mb-16">Programlarımız</h2>
+  <div class="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto">
+    <div class="p-6 rounded-xl shadow-xl hover:shadow-2xl transition text-center card">
+      <div class="text-black text-5xl mb-4"><i class="fas fa-dumbbell"></i></div>
+      <h3 class="text-2xl font-semibold mb-2">Fitness</h3>
+      <p>Kondisyon ve kuvvet antrenmanları ile formda kalmanı sağlıyoruz.</p>
+    </div>
+    <div class="p-6 rounded-xl shadow-xl hover:shadow-2xl transition text-center card">
+      <div class="text-black text-5xl mb-4"><i class="fas fa-user"></i></div>
+      <h3 class="text-2xl font-semibold mb-2">Personal Training</h3>
+      <p>Sana özel antrenman ve beslenme programı ile hedeflerine daha hızlı ulaş.</p>
+    </div>
+    <div class="p-6 rounded-xl shadow-xl hover:shadow-2xl transition text-center card">
+      <div class="text-black text-5xl mb-4"><i class="fas fa-laptop"></i></div>
+      <h3 class="text-2xl font-semibold mb-2">Online Coaching</h3>
+      <p>Uzaktan takip ve birebir koçluk ile her yerde bizimlesin.</p>
+    </div>
+    <div class="p-6 rounded-xl shadow-xl hover:shadow-2xl transition text-center card">
+      <div class="text-black text-5xl mb-4"><i class="fas fa-fist-raised"></i></div>
+      <h3 class="text-2xl font-semibold mb-2">Boxing</h3>
+      <p>Profesyonel antrenörler eşliğinde boks tekniklerini öğrenin.</p>
+    </div>
+    <div class="p-6 rounded-xl shadow-xl hover:shadow-2xl transition text-center card">
+      <div class="text-black text-5xl mb-4"><i class="fas fa-bolt"></i></div>
+      <h3 class="text-2xl font-semibold mb-2">Kickboxing</h3>
+      <p>Kondisyon, hız ve teknik üzerine yoğun kickboks seansları.</p>
+    </div>
+    <div class="p-6 rounded-xl shadow-xl hover:shadow-2xl transition text-center card">
+      <div class="text-black text-5xl mb-4"><i class="fas fa-fire"></i></div>
+      <h3 class="text-2xl font-semibold mb-2">Muay Thai</h3>
+      <p>Geleneksel Tayland dövüş sanatını en etkili haliyle öğren.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="py-20 px-6 bg-white text-black">
+  <h2 class="text-4xl font-bold text-center mb-16">Salonumuzdan Kareler</h2>
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+    <a href="images/1.jpeg" class="glightbox"><img src="images/1.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/2.jpeg" class="glightbox"><img src="images/2.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/3.jpeg" class="glightbox"><img src="images/3.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/4.jpeg" class="glightbox"><img src="images/4.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/5.jpeg" class="glightbox"><img src="images/5.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/6.jpeg" class="glightbox"><img src="images/6.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/7.jpeg" class="glightbox"><img src="images/7.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+    <a href="images/8.jpeg" class="glightbox"><img src="images/8.jpeg" class="rounded-xl shadow-lg gallery-img"></a>
+  </div>
+</section>
+
+<section id="contact" class="py-20 px-6 bg-white text-black">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-8">İletişim</h2>
+    <p class="mb-3 text-lg">📍 <strong>Adres:</strong> Alacaatlı, Mehmet Rifat Börekçi No:37 D:F, 06810 Çankaya/Ankara</p>
+    <p class="mb-3 text-lg">📞 <strong>Telefon:</strong> +90 552 867 08 06</p>
+    <p class="mb-3 text-lg">📧 <strong>E-posta:</strong> pagantrainingclub@gmail.com</p>
+    <p class="mb-8 text-lg">📸 <a href="https://www.instagram.com/pagan_training_club/" target="_blank" class="text-red-600 hover:underline">Instagram'da bizi takip et</a></p>
+    <iframe src="https://www.google.com/maps?q=Alacaatlı,+Mehmet+Rifat+Börekçi+No:37+D:F,+06810+Çankaya/Ankara&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" class="rounded-lg shadow-lg"></iframe>
+  </div>
+</section>
+
+<footer class="text-center py-6 bg-gray-900 text-gray-300">
+  © 2025 Pagan Training Club | Tüm hakları saklıdır.
+</footer>
+
+</body>
+</html>
